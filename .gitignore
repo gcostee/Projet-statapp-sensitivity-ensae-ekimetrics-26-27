@@ -1,0 +1,3 @@
+# Local cache
+__pycache__/*
+*.py[cod]
