@@ -1,0 +1,20 @@
+# Python 3.11. Versions used to run kits A and B.
+#   pip install -r requirements.txt
+# On Windows, PyTensor also wants a C++ compiler (conda install m2w64-toolchain, or use WSL);
+# without one it falls back to slow pure-Python code. Sampling itself runs in NumPyro (JAX).
+pymc==5.28.5
+pymc-marketing==0.19.2
+pymc-extras==0.10.0
+arviz==0.19.0
+numpyro==0.21.0
+jax==0.10.2
+jaxlib==0.10.2
+google-meridian==2.0.0
+tensorflow==2.21.0
+numpy==2.3.5
+scipy==1.17.1
+pandas==2.3.3
+matplotlib==3.10.9
+scikit-learn==1.9.0
+statsmodels==0.14.6
+ipykernel

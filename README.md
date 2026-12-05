@@ -1,0 +1,1 @@
+# Sensibilité au choix des lois a priori dans les modèles bayésiens hiérarchiques : Effets sur l'estimation et sur la décision
