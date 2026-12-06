@@ -1,3 +1,6 @@
 # Local cache
 __pycache__/*
 *.py[cod]
+
+# Data files
+open_data/*
